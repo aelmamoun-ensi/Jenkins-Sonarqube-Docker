@@ -184,7 +184,7 @@
 }).call(this);
 
 
-wow = new WOW(
+const wow = new WOW(
   {
     animateClass: 'animated',
     offset: 50
